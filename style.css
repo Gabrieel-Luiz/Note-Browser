@@ -1,0 +1,148 @@
+:root {
+    --color1: rgb(255, 255, 255);
+    --color2: rgb(0, 0, 0);
+    --color3: rgb(0, 217, 255);
+    --color4: rgb(17, 0, 255);
+    --color5: rgb(195, 0, 255);
+    --color6: rgb(255, 0, 0);
+
+}
+
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#eef2f7;
+    padding:40px;
+}
+
+.container{
+    position: absolute;
+    top: 20px;
+    right: 450px;
+    width: 1370px;
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0, 0, 0, 0.540);
+}
+
+
+.container2{
+    position:absolute;
+    top: 20px;
+    right:40px;
+    width:400px;
+    background:#fff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0, 0, 0, 0.540);
+}
+
+.layout {
+    position: relative;
+}
+
+h1{
+    text-align:center;
+    color:#333;
+    margin-bottom:25px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-bottom:18px;
+    font-size:15px;
+}
+
+textarea{
+    min-height:120px;
+    resize:vertical;
+}
+
+button{
+    border:none;
+    cursor:pointer;
+    border-radius:8px;
+    padding:12px 18px;
+    font-size:15px;
+}
+
+#btnSalvar{
+    background:var(--color4);
+    color: var(--color1);
+    width:100%;
+}
+
+#btnSalvar:hover{
+    background:#1976D2;
+}
+
+hr{
+    display: none;
+    margin:30px 0;
+}
+
+
+#lista{
+    position: relative;
+    top: 400px;
+    width: 750px;
+    right: -20px;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card{
+    margin-bottom: 10px;
+    min-width:250px;
+    max-width:400px;
+    width:fit-content;
+    height:auto;
+    padding: 20px;
+    background: #fafafa;
+    border-left: 6px solid #2196F3;
+    border-radius: 8px;
+}
+
+.card p{
+    white-space:pre-wrap;
+    overflow-wrap:break-word;
+    word-break:break-word;
+}
+
+.card h3{
+    color:#222;
+    margin-bottom:10px;
+}
+
+.excluir{
+    background:var(--color6);
+    color:var(--color1);
+}
+
+.excluir:hover{
+    background:#c62828;
+}
+
+.vazio{
+    text-align:center;
+    color:#777;
+    margin-top:20px;
+}

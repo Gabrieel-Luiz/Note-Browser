@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Anotações Rápida</title>
+    </head>
+    <body>
+        
+        <div class="layout">
+            <div class="container">
+                <h1>Guia Rápido 📝</h1>
+                <input type="text" id="titulo" placeholder="Digite o título">
+                <textarea id="descricao" placeholder="Digite a descrição"></textarea>
+                <button onclick="salvar()">Salvar</button>
+            </div>
+
+                <hr>
+                <div class="container2">
+                    <h2>Pesquisar</h2>
+                    <input type="text" id="pesquisa"
+                        placeholder="Pesquisar por título"
+                        onkeyup="mostrar()"> 
+                    <button onclick="mostrar()">🔎</button>
+                </div>
+                <div id="lista"></div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html> 
